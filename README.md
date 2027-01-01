@@ -34,4 +34,21 @@ Learning and development in progress!
 - Interested in hardware and software
 - Learning by building projects
 
+🔬 Live Simulation
+
+This project is simulated using Wokwi.
+
+🚀 "View Automatic Street Light Simulation" (https://wokwi.com/projects/484384660559025153)
+
+🛠️ Tools Used
+
+- Wokwi Simulator
+- LDR Sensor
+- LED
+- Arduino (if used in the simulation)
+
+📌 Project Status
+
+Learning and development in progress.
+
 My first step into the world of electronics and engineering. ⚡
