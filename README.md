@@ -27,4 +27,11 @@ To understand how light intensity can control an LED automatically.
 
 Learning and development in progress!
 
+## 👩‍💻 About the Developer
+
+- ECE Student
+- Exploring electronics and programming
+- Interested in hardware and software
+- Learning by building projects
+
 My first step into the world of electronics and engineering. ⚡
